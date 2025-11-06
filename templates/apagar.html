@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apagar</title>
+    <style>
+        h1 {
+            font-family: arial;
+            font-size: 15pt;
+            text-align: center;
+            /* double (é isso ==) */
+            border-bottom: 8px double #a0025e;
+            margin-bottom: 50px;
+
+        }
+
+        div button {
+            border: 0;
+            text-decoration: none;
+            padding: 20px;
+            background-color: #f3cbe4;
+            color: #ffffff;
+            font-weight: bold;
+            transition: ease 0.5s;
+            cursor:pointer;
+
+        }
+
+        div button:hover {
+            transform: scale(1.2);
+            transform: rotate(360deg);
+            border-radius: 20px;
+        }
+
+        div {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Você apagou o produto</h1>
+    <div>
+        <button onclick="history.back()">Voltar</button>
+    </div>
+</body>
+
+</html>
